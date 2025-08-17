@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jerry Game shop</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>JERRY</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Shop</a>
+      <a href="#">Info</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Meet the New You</h2>
+    <p>Sisburma’s bestselling products can be dressed up or down, perfect for any occasion.</p>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <div class="product">
+      <img src="Screenshot 2025-08-17 150356.png" alt="Product 1">
+      <div class="product-info">
+        <h3>SISBandana</h3>
+        <p>$25</p>
+        <button class="btn">Shop Now</button>
+      </div>
+    </div>
+    
+    <div class="product">
+      <img src="Screenshot 2025-08-17 151150.png" alt="Product 2">
+      <div class="product-info">
+        <h3>SISBURMA RVST Collection</h3>
+        <p>$40</p>
+        <button class="btn">Shop Now</button>
+      </div>
+    </div>
+
+    <div class="product">
+      <img src="photo_2025-07-30_11-52-03 (2) - Copy.jpg" alt="Product 3">
+      <div class="product-info">
+        <h3>Performa Cotton Tee</h3>
+        <p>$30</p>
+        <button class="btn">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SISBURMA - All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Example JavaScript (Alert on click)
+    const buttons = document.querySelectorAll(".btn");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        alert("Added to cart! (Demo)");
+      });
+    });
+  </script>
+</body>
+</html>
